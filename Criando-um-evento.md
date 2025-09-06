@@ -24,5 +24,23 @@ Dentro do PELD Iguaçu, a organização espacial se subdivide em três módulos:
 
 Perceba, portanto, que o PELD Iguaçu está inserido em uma estrutura hierárquica maior, composta por diferentes níveis organizacionais, do PPBio MA até os pontos amostrais. Essa estrutura garante padronização metodológica e possibilita a integração dos dados entre múltiplas escalas espaciais e projetos de pesquisa.
 
-## E ok, mas como isso se aplicaria na minha tabela de eventos?
-Lembra que na seção anterior falamos da estrutura da tabela, e que mencionamos o parentEventID? 
+## Obs. 1: E como isso se aplica à minha tabela de eventos?
+
+Lembra que, na seção anterior, discutimos a estrutura da tabela e mencionamos o campo parentEventID? Agora que compreendemos a hierarquia dos eventos, podemos preencher esse campo de forma consistente.
+
+Uma coleta realizada em um ponto amostral deve, obrigatoriamente, estar vinculada a uma parcela. Assim, todo evento cujo local de referência seja um ponto terá, como parentEventID, a parcela correspondente. No entanto, não paramos na parcela: também é necessário referenciar o módulo onde a parcela está inserida, garantindo a correta contextualização espacial.
+
+Exemplo:
+
+`(ID do Módulo + ID da Parcela + ID do Ponto)`
+
+
+Mas e no caso de coletas realizadas ao longo do percurso da parcela, sem um ponto amostral específico? Nessa situação, a referência deve incluir apenas o módulo e a parcela, pois não há um ponto associado.
+
+Exemplo:
+
+`(ID do Módulo + ID da Parcela)`
+
+**Por que não referenciamos o PELD e o PPBio?**
+
+Os datasets são disponibilizados exclusivamente para edição pelos pesquisadores pontos focais do PELD. Portanto, todos os dados registrados nas tabelas correspondem intrinsecamente ao PELD Iguaçu e, por consequência, ao PPBio Mata Atlântica. Como esses níveis hierárquicos já são implicitamente definidos, não há necessidade de referenciá-los no parentEventID.
