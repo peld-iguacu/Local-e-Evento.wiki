@@ -23,7 +23,7 @@ A Figura 1 ilustra essa hierarquia de maneira clara. No topo da estrutura encont
 Dentro do PELD Iguaçu, a organização espacial se subdivide em três módulos: Foz do Iguaçu, São Miguel do Iguaçu e Céu Azul. Cada módulo, por sua vez, contém quinze parcelas, e, dentro de cada parcela, são estabelecidos vinte e cinco pontos amostrais (Figura 2).
 
 Figura 2 - Módulos, parcelas e pontos do PELD Iguaçu
-<img width="2415" height="730" alt="PPBio Mata Atlântica (2)" src="https://github.com/user-attachments/assets/9bb402fb-0c47-45b7-a2b1-18e769a1a857" />
+<img width="2415" height="630" alt="PPBio Mata Atlântica (2)" src="https://github.com/user-attachments/assets/9bb402fb-0c47-45b7-a2b1-18e769a1a857" />
 
 Perceba, portanto, que o PELD Iguaçu está inserido em uma estrutura hierárquica maior, composta por diferentes níveis organizacionais, do PPBio MA até os pontos amostrais. Essa estrutura garante padronização metodológica e possibilita a integração dos dados entre múltiplas escalas espaciais e projetos de pesquisa.
 
