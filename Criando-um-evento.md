@@ -16,7 +16,7 @@ Agora que conhecemos o que é um evento, agora temos que entender a estrutura de
 Agora que compreendemos como construir a tabela EventID, é necessário avançar para um aspecto conceitualmente mais complexo: a hierarquia dos eventos. Mas afinal, existe uma hierarquia entre os eventos? Sim. Nos sítios vinculados às Pesquisas Ecológicas de Longa Duração (PELD), os eventos são organizados de forma estruturalmente hierarquizada, especialmente quando consideramos que cada pesquisa (como a sua, por exemplo) integra um projeto maior, composto por centenas de outras pesquisas inter-relacionadas.
 
 Figura 1 - Hierarquia dos eventos no âmbito do PELD Iguaçu
-<img width="1526" height="749" alt="PPBio Mata Atlântica (1)" src="https://github.com/user-attachments/assets/232b8fac-4815-4982-841b-8b1a572dc36c" />
+<img width="749" height="1526" alt="PPBio Mata Atlântica (1)" src="https://github.com/user-attachments/assets/232b8fac-4815-4982-841b-8b1a572dc36c" />
 
 A Figura 1 ilustra essa hierarquia de maneira clara. No topo da estrutura encontra-se o Programa de Pesquisas em Biodiversidade da Mata Atlântica (PPBio MA), que engloba diversos sítios de PELD distribuídos pela região. Entre esses sítios está o PELD Iguaçu, do qual sua pesquisa faz parte, posicionado logo abaixo do PPBio MA.
 
