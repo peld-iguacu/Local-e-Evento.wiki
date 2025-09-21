@@ -35,16 +35,11 @@ A resposta é não, para facilitar o preenchimento dos dados pelos pesquisadores
 # 3. Regras gerais
 
 **Pode**
-
-Repetir o mesmo _locationID_ para várias coletas (crie novos _eventID_ para cada dia/intervalo).
+a. Repetir o mesmo _locationID_ para várias coletas (crie novos _eventID_ para cada dia/intervalo).
 
 
 **Não pode**
-
-Mudar um _locationID_ já usado em dados publicados (_se precisar corrigir, crie um novo e avise o responsável_).
-
-Deixar de preencher o _parentLocationID_ (ele é obrigatório para manter a “árvore”).
-
-Colocar / no eventID.
-
-Inventar códigos: se não achar no codebook, peça criação ao responsável.
+a. Mudar um _locationID_ já usado em dados publicados (_se precisar corrigir, crie um novo e avise o responsável_).
+b. Deixar de preencher o _parentLocationID_ (ele é obrigatório para manter a “árvore”).
+c. Colocar '/' no eventID.
+d. Inventar códigos: se não achar no codebook, peça criação ao responsável.
