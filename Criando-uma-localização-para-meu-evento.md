@@ -28,18 +28,31 @@ Se em vez da parcela toda fosse apenas um ponto específico, o código teria mai
 # 2. Tabela com as localidades do PELD
 
 Mas eu precisarei criar um código toda vez que farei uma coleta? 
-A resposta é não, para facilitar o preenchimento dos dados pelos pesquisadores, a equipe de ciência de dados do PELD Iguaçu, desenvolveu uma planilha com todos LocationID's (Identificadores de Localização) do PELD Iguaçu. [Acesse a planilha clicando aqui](https://docs.google.com/spreadsheets/d/1C6n_mi8AeQnCBm1tJsYVuEntleq6rtEzALq7ZoujmR4/edit?usp=sharing)
+A resposta é não, para facilitar o preenchimento dos dados pelos pesquisadores, a equipe de ciência de dados do PELD Iguaçu, desenvolveu uma planilha com todos LocationID's (Identificadores de Localização) do PELD Iguaçu. [Acesse a planilha (ou, codebook) clicando aqui](https://docs.google.com/spreadsheets/d/1C6n_mi8AeQnCBm1tJsYVuEntleq6rtEzALq7ZoujmR4/edit?usp=sharing)
 
 
 ***
 # 3. Regras gerais
 
-**Pode**
+**Pode**:
 a. Repetir o mesmo _locationID_ para várias coletas (crie novos _eventID_ para cada dia/intervalo).
 
 
-**Não pode**
+**Não pode**:
 a. Mudar um _locationID_ já usado em dados publicados (_se precisar corrigir, crie um novo e avise o responsável_).
 b. Deixar de preencher o _parentLocationID_ (ele é obrigatório para manter a “árvore”).
 c. Colocar '/' no eventID.
 d. Inventar códigos: se não achar no codebook, peça criação ao responsável.
+
+
+***
+# Dúvidas comuns (FAQ)
+
+**“Não sei o código da trilha/parcela.”**
+Procure no codebook. Se não existir, peça para o responsável criar (não invente).
+
+**“Registrei um ponto medido com 10 m desde o marco 0.”**
+Conforme a metodologia RAPELD, utilize apenas os pontos definidos no codebook.
+
+**“Posso reaproveitar um código antigo?”**
+Não. Códigos não são reciclados. Se algo mudou, crie um novo.
